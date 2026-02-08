@@ -4,6 +4,12 @@ from node_controller import NodeController
 
 
 def main():
+    """
+    This code demonstrates the usage of consistent hashing with virtual nodes to evenly distribute tasks across multiple nodes.
+    It creates a NodeController with a specified number of virtual hosts, adds several nodes to the controller,
+    and then adds a large number of tasks to the nodes. Finally, it prints out the number of tasks assigned to each node.
+
+    """
     node_controller = NodeController(virtual_host_count=100)
 
     for i in range(10):
